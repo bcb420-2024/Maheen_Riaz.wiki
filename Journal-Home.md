@@ -4,5 +4,7 @@ Hello Everyone, my name is Maheen and I am a 4th-year undergraduate student purs
 
 ### Journal Entries ###
 
+Course Set-up
+
 
 
