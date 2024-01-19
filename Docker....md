@@ -9,3 +9,5 @@ Update: The issue seems to be from the lack of access to the whole directory on 
 * Container ran fine and this time I was able to connect to localhost:8787.
 
 ** Ran a test file to see if it works and remains present in the directory. It works!
+
+* Changed the container name using the `docker rename` command
