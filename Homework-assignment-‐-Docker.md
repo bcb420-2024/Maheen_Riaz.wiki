@@ -36,6 +36,6 @@ I created a custom docker image based on `risserlin/bcb420-base-image:winter2024
 
 
 Notes: 
-> ` --deps TRUE` is required to make sure that [all dependencies are installed as well for the packages](https://stackoverflow.com/questions/45289764/install-r-packages-using-docker-file) according to [Agustín Díaz](https://stackoverflow.com/users/13229340/agust%c3%adn-d%c3%adaz) 
+> ` --deps TRUE` is required to make sure that [all dependencies are installed as well for the packages](https://stackoverflow.com/questions/45289764/install-r-packages-using-docker-file/71079625?r=SearchResults&s=1%7C21.0506#71079625) according to [Agustín Díaz](https://stackoverflow.com/users/13229340/agust%c3%adn-d%c3%adaz) 
 
 > DeSeq2 was installed using the commands [provided](https://bioconductor.org/packages/release/bioc/html/DESeq2.html)
