@@ -25,7 +25,7 @@ I created a custom docker image based on `risserlin/bcb420-base-image:winter2024
 * Container properties: 
    * `container ID 0fb6adb1c1a9`
    * Container name: Homework_Assignment 
-
+* [Docker image](https://hub.docker.com/repository/docker/maheenriaz00/maheen_bcb420/general) `docker pull maheenriaz00/maheen_bcb420:latest`
 
 ###  RNotebook and Computing 
 
