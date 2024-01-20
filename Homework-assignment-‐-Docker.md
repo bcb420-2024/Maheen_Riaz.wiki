@@ -29,9 +29,28 @@ I created a custom docker image based on `risserlin/bcb420-base-image:winter2024
 
 ###  RNotebook and Computing 
 
-** to be updated **
+* Create a matrix `fold <- matrix(sample(1:50), nrow = 5, ncol = 10)` 
+* Set column and row names `cols <- c('cond1', 'cond2', 'cond3', 'cond4', 'cond5', 'ctrl1', 'ctrl2', 'ctrl3', 'ctrl4', 'ctrl5') /
+rows <- c('gene1', 'gene2', 'gene3', 'gene4', 'gene5')`
+* Set condition to the column names 
+`conditions <- data.frame(c('Conditions','Controls', each = 5))`
+* Compute the fold change for each gene.
+`library('DESeq2')`
+  * `genefold <- DESeqDataSetFromMatrix(countData = fold, colData = conditions, design = ~ condition)`
+
+* Computation did not run successfully
+
+### Add files to Git Repo
+* Docker file was first pushed to Docker Hub Repo 
+  * [Docker image](https://hub.docker.com/repository/docker/maheenriaz00/maheen_bcb420/general)
+
+* Was unable to push RNotebook as it was running through the container. 
+   * After doing some research, I suspect that it would have been easier to do it through the terminal if the container consisted of Git. Since I did not install git when building the image and container, it would be risky to edit the Docker File. I am guessing it will probably be safe to start with a new container with Git installed in it.
 
 
+### Next steps and future considerations
+1. Complete and debug the gene expression analysis 
+2. Make sure to install Git when building new containers and images
 
 
 
