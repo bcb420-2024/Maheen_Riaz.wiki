@@ -9,7 +9,10 @@ Utilized suggested filters to browse β-thalassemia studies.
 
 ### Clean the data and map to HUGO symbols
 
-
+1. Download the data
+2. Assess the data 
+3. Map the data
+4. Clean 
 
 ### Apply Normalization
 
