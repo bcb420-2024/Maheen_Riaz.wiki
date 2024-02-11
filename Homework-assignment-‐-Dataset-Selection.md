@@ -1,4 +1,4 @@
-### Dataset 
+### Dataset - Status: Approved
 Utilized suggested filters to browse β-thalassemia studies. 
 * [GSE117221: Gender-specific transcriptional profiles identified in β-thalassemia patients](https://www-ncbi-nlm-nih-gov.myaccess.library.utoronto.ca/gds/?term=GSE117221[Accession])
   * Organism: Homo Sapien
