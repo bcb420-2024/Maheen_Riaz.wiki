@@ -37,16 +37,17 @@ Before starting anything, I tested if I could use R studio outside Docker and se
 
 > **References**
 
-> Anders, S., McCarthy, D. J., Chen, Y., Okoniewski, M., Smyth, G. K., Huber, W., & Robinson, M. D. (2013). Count-based differential expression analysis of RNA sequencing data using R and Bioconductor. Nature Protocols, 8(9), Article 9. https://doi.org/10.1038/nprot.2013.099
+> Anders, S., McCarthy, D. J., Chen, Y., Okoniewski, M., Smyth, G. K., Huber, W., & Robinson, M. D. (2013). Count-based differential expression analysis of RNA sequencing data using R and Bioconductor. *Nature Protocols*, 8(9), Article 9. https://doi.org/10.1038/nprot.2013.099
+
+> Davis S, Meltzer P (2007). GEOquery: a bridge between the Gene Expression Omnibus (GEO) and BioConductor. *Bioinformatics*, 14, 1846–1847. https://doi.org/doi:10.18129/B9.bioc.GEOquery
+
+> Evans, C., Hardin, J., & Stoebel, D. M. (2018). Selecting between-sample RNA-Seq normalization methods from the perspective of their assumptions. *Briefings in Bioinformatics*, 19(5), 776–792. https://doi.org/10.1093/bib/bbx008
 
 
-> Evans, C., Hardin, J., & Stoebel, D. M. (2018). Selecting between-sample RNA-Seq normalization methods from the perspective of their assumptions. Briefings in Bioinformatics, 19(5), 776–792. https://doi.org/10.1093/bib/bbx008
+> Robinson, M. D., & Oshlack, A. (2010). A scaling normalization method for differential expression analysis of RNA-seq data. *Genome Biology* , 11(3), R25. https://doi.org/10.1186/gb-2010-11-3-r25
 
 
-> Robinson, M. D., & Oshlack, A. (2010). A scaling normalization method for differential expression analysis of RNA-seq data. Genome Biology, 11(3), R25. https://doi.org/10.1186/gb-2010-11-3-r25
-
-
-> Xie, Y., Allaire, J. J., & Grolemund, G. (2023). R Markdown: The Definitive Guide. Chapman & Hall/CRC. https://bookdown.org/yihui/rmarkdown/html-document.html
+> Xie, Y., Allaire, J. J., & Grolemund, G. (2023). R Markdown: The Definitive Guide. *Chapman & Hall/CRC*. https://bookdown.org/yihui/rmarkdown/html-document.html
 
 
 ***
