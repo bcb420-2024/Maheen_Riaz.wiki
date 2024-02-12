@@ -9,7 +9,7 @@ Utilized suggested filters to browse β-thalassemia studies.
 ***
 
 #### Testing 
-Before starting anything, I tested if I could use R studio outside Docker and see if the notebook was compatible. I used the docker image provided by the instructor from the original setup. It worked. 
+Before starting anything, I tested if I could use R studio outside of Docker and see if the notebook was compatible within it. I used the docker image provided by the instructor from the original setup. It worked. 
 
 
 ### Report Formatting
