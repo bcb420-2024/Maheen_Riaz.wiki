@@ -6,6 +6,19 @@ Utilized suggested filters to browse β-thalassemia studies.
   * [Citation](https://www-ncbi-nlm-nih-gov.myaccess.library.utoronto.ca/pmc/articles/PMC8018115/)
   * Sample size: 49
 
+***
+
+#### Testing 
+Before starting anything, I tested if I could use R studio outside Docker and see if the notebook was compatible. I used the docker image provided by the instructor from the original setup. It worked. 
+
+
+### Report Formatting
+* Utilized following functions to improve aesthetics. Functions were obtained from the R Markdown: The Definitive Guide (Xie et al., 2023). 
++ `smooth_scroll: true` smoother navigation to sections
++ `toc_float: true ` creates a floating TOC on the side of the report
+
+
+***
 
 ### Clean the data and map to HUGO symbols
 
@@ -23,3 +36,20 @@ Utilized suggested filters to browse β-thalassemia studies.
 ### Report Submission
 
 > **References**
+
+> Anders, S., McCarthy, D. J., Chen, Y., Okoniewski, M., Smyth, G. K., Huber, W., & Robinson, M. D. (2013). Count-based differential expression analysis of RNA sequencing data using R and Bioconductor. Nature Protocols, 8(9), Article 9. https://doi.org/10.1038/nprot.2013.099
+
+
+> Evans, C., Hardin, J., & Stoebel, D. M. (2018). Selecting between-sample RNA-Seq normalization methods from the perspective of their assumptions. Briefings in Bioinformatics, 19(5), 776–792. https://doi.org/10.1093/bib/bbx008
+
+
+> Robinson, M. D., & Oshlack, A. (2010). A scaling normalization method for differential expression analysis of RNA-seq data. Genome Biology, 11(3), R25. https://doi.org/10.1186/gb-2010-11-3-r25
+
+
+> Xie, Y., Allaire, J. J., & Grolemund, G. (2023). R Markdown: The Definitive Guide. Chapman & Hall/CRC. https://bookdown.org/yihui/rmarkdown/html-document.html
+
+
+***
+
+> *Notes*
+* It was easier to use the original docker image with tag `:winter-2024-arm64`. Docker significantly slows down the computer
