@@ -22,18 +22,19 @@ Before starting anything, I tested if I could use R studio outside of Docker and
 
 ### Clean the data and map to HUGO symbols
 
-1. Download the data
-2. Assess the data 
-3. Map the data
-4. Clean 
+1. **Download the data**
++ The data intake ran fine however the supplementary files were scattered. This means that each sample has separate files for all three conditions (TM, TI, H). All files were joined together into a main dataset matrix as advised by the professor.  
+2. **Assess the data** 
+3. **Map the data**
+4. **Clean** 
 
-### Apply Normalization
-
-
-### Interpret, and document
+### **Apply Normalization**
 
 
-### Report Submission
+### **Interpret, and document**
+
+
+### **Report Submission**
 
 > **References**
 
