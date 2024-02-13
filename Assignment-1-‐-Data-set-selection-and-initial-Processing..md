@@ -24,9 +24,16 @@ Before starting anything, I tested if I could use R studio outside of Docker and
 
 1. **Download the data**
 + I had to untar the tar (zip file) for the raw data. The original supplementary files were already cleaned up and normalized. 
-+ The data intake ran fine however the supplementary files were scattered. This means that each sample has separate files for all three conditions (TM, TI, H). All files were joined together into a main dataset matrix by the first coloumn as advised by the professor.  
++ The data intake ran fine however the supplementary files were scattered. This means that each sample has separate files for all three conditions (TM, TI, H). All files were joined together into a main dataset matrix by the first column as advised by the professor.  
 2. **Assess the data** 
++ The data was already pretty neat however, the column names for the sample had to be changed.
 3. **Map the data**
++ One issue was that the gene IDs were not present in a sense that they had no prefix to determine whether ensemble or some other function could be used to map. The dataset already had mapped gene names. 
++ The professor presented new options released by GEO which allowed us to get a better version with IDs. I used the following query to map the symbols.
++ `id_conversion <- getBM(attributes = c("entrezgene_id","hgnc_symbol"),
+                            filters = c("entrezgene_id"),
+                            values = gene_id,
+                            mart = ensembl)`
 4. **Clean** 
 
 ### **Apply Normalization**
