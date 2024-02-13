@@ -24,7 +24,7 @@ Before starting anything, I tested if I could use R studio outside of Docker and
 
 1. **Download the data**
 + I had to untar the tar (zip file) for the raw data. The original supplementary files were already cleaned up and normalized. 
-+ The data intake ran fine however the supplementary files were scattered. This means that each sample has separate files for all three conditions (TM, TI, H). All files were joined together into a main dataset matrix as advised by the professor.  
++ The data intake ran fine however the supplementary files were scattered. This means that each sample has separate files for all three conditions (TM, TI, H). All files were joined together into a main dataset matrix by the first coloumn as advised by the professor.  
 2. **Assess the data** 
 3. **Map the data**
 4. **Clean** 
