@@ -17,3 +17,8 @@
 
 
 > Sources
+
+Yunshun Chen, Lizhong Chen, Aaron T. L. Lun, Pedro L. Baldoni, & Gordon K. Smyth. (2024). edgeR 4.0: Powerful differential analysis of sequencing data with expanded functionality and improved support for small counts and larger datasets. bioRxiv, 2024.01.21.576131. https://doi.org/10.1101/2024.01.21.576131
+
+
+https://www.bioconductor.org/packages/release/bioc/vignettes/DESeq2/inst/doc/DESeq2.html
