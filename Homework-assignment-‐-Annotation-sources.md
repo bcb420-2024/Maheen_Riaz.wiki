@@ -17,7 +17,7 @@
    * In general it is [formatted](https://www.disgenet.org/downloads) as tab-separated files, APIs and UMLS CUI. 
 
 6. **What identifiers are associated with these annotations?**
-   * It uses UMLS CUI (mapping), MeSH, or MIM identifiers (disease terminology). 
+   * It uses UMLS CUI (mapping), MeSH, and MIM identifiers (disease terminology). 
 
 
 > Sources
