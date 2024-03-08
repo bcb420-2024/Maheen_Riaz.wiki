@@ -39,7 +39,13 @@ Run a [g:profiler ](https://biit.cs.ut.ee/gprofiler/gost)enrichment analysis wit
   * This list represents High-grade serous ovarian carcinoma (HGSOC) because the terms are related to immune system and its pathways (Khashaba et al., 2022). 
 
 * Bonus: The top gene returned for this comparison is TFEC (ensembl gene id:ENSG00000105967). Is it found annotated in any of the pathways returned by g:profiler for our query? What terms is it associated with it g:profiler?
-  * If the size is limited to between 5 and 200 genes TFEC is not found annotated in any of the sources. 
+  * If the size is limited to between 5 and 200 genes TFEC is not found annotated in any of the sources. When expanding the size to be between  3 to 10000 genes resulted in the following: 
+    * GO:BP - response to stimulus
+    * GO:BP - response to stress
+    * GO:BP - cellular response to stimulus
+    * GO:BP - positive regulation of biological processes
+
+
 
 
 > Khashaba, M., Fawzy, M., Abdel-Aziz, A., Eladawei, G., & Nagib, R. (2022). Subtyping of high grade serous ovarian carcinoma: 
