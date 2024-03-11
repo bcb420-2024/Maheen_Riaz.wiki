@@ -18,7 +18,10 @@ Utilized suggested filters to browse β-thalassemia studies.
 
 
 ### Differential Gene Expression
+- The following warning kept coming up when I tried to estimate dispersion `d2 <- estimateDisp(d2, model_design)
+Warning: No residual df: setting dispersion to NA`
 
+- To overcome this, I specified my condition type into broad categories meaning that they were mainly classified as TM, TI and H. This seemed to solve the issue.
 
 ### Thresholded over-representation analysis
 
