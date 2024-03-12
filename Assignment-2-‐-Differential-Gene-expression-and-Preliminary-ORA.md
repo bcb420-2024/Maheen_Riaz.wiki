@@ -26,6 +26,7 @@ Warning: No residual df: setting dispersion to NA`
 - Since there are three conditions (H, TM, TI), In this assignment H (control) and TM will be compared. This is because Nanou et al. (2021) found more deviated expression of genes between healthy and TM patients. Furthermore, the lack of difference between TM and TI was determined because most differentially expressed genes in TI were also found in TM (Nanou et al., 2021).
 
 - In order to find genes of interest we can look at genes that have the highest statistical significance as well topTags obtained from differential expression. The top genes came out to be OTOAP1, NIPAL4, FAM177B, SESN2, and NUPR1 for both p <0.05 and FDR <0.05 thresholds. 
+- I decided to use MA plot because it shows the average expression between the conditions 
 
 
 ### Thresholded over-representation analysis
