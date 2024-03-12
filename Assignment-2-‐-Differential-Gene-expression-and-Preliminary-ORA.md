@@ -23,9 +23,9 @@ Warning: No residual df: setting dispersion to NA`
 
 - To overcome this, I specified my condition type into broad categories meaning that they were mainly classified as TM, TI and H. This seemed to solve the issue.
 
-- Since there are three conditions (H, TM, TI), In this assignment H (control) and TM will be compared. This is because Nanou et al. (2021) found more deviated expression of genes between healthy and TM patients. Furthermore, the lack of difference between TM and TI was determined becuase most differentially expressed genes in TI were also found in TM (Nanou et al., 2021).
+- Since there are three conditions (H, TM, TI), In this assignment H (control) and TM will be compared. This is because Nanou et al. (2021) found more deviated expression of genes between healthy and TM patients. Furthermore, the lack of difference between TM and TI was determined because most differentially expressed genes in TI were also found in TM (Nanou et al., 2021).
 
-- Another issue that came up was `Error in glmFit.default(sely, design, offset = seloffset, dispersion = 0.05, : nrow(design) disagrees with ncol(y)`. Which I solved by removing NA condition type
+- In order to find genes of interest we can look at genes that have the highest statistical significance as well topTags obtained from differential expression. The top genes came out to be OTOAP1, NIPAL4, FAM177B, SESN2, and NUPR1 for both p <0.05 and FDR <0.05 thresholds. 
 
 
 ### Thresholded over-representation analysis
