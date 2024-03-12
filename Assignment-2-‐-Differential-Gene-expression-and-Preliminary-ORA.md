@@ -48,3 +48,5 @@ Warning: No residual df: setting dispersion to NA`
 * Make sure that the assignment compile with our docker by running the following command:
 
 `docker run --rm -it -v "$(pwd)":/home/rstudio/projects --user rstudio risserlin/bcb420-base-image /usr/local/bin/R -e "rmarkdown::render('/home/rstudio/projects/name_of_rmd.Rmd',output_file='/home/rstudio/projects/name_of_html.html')" > processing_output_filename`
+
+same error kept coming up that images don't exist even though they do. I dont know what to do.
