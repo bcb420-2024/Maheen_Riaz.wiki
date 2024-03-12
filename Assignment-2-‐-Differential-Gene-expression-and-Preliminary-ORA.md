@@ -25,7 +25,7 @@ Warning: No residual df: setting dispersion to NA`
 
 - Since there are three conditions (H, TM, TI), In this assignment H (control) and TM will be compared. This is because Nanou et al. (2021) found more deviated expression of genes between healthy and TM patients. Furthermore, the lack of difference between TM and TI was determined becuase most differentially expressed genes in TI were also found in TM (Nanou et al., 2021).
 
-- Another issue that came up was `Error in glmFit.default(sely, design, offset = seloffset, dispersion = 0.05, : nrow(design) disagrees with ncol(y)`. Which I solved by explicitly including the dimensions of filtered_data matrix
+- Another issue that came up was `Error in glmFit.default(sely, design, offset = seloffset, dispersion = 0.05, : nrow(design) disagrees with ncol(y)`. Which I solved by removing NA condition type
 
 
 ### Thresholded over-representation analysis
