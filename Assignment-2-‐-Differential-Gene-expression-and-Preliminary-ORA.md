@@ -31,9 +31,11 @@ Warning: No residual df: setting dispersion to NA`
 
 ### Thresholded over-representation analysis
 
+- GeneTrail for analysis 
 
 ### Interpretation
 
+- other studies have also discussed downregulated genes in thalassemia patients 
 
 ### References 
 
