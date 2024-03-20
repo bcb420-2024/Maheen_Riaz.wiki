@@ -1,15 +1,22 @@
+I downloaded the GSEA application on Mac. 
+
 A GSEA preranked analysis is performed on g:Profiler using the following parameters :
 
 
 * [mesenchymal vs immuno rank fileLinks to an external site.](https://github.com/bcb420 2020/Student_Wiki/blob/master/MesenvsImmuno_RNASeq_ranks.rnk)
-* genesets from the [baderlab genesetLinks to an external site.](http://download.baderlab.org/EM_Genesets/) collection from March 1, 2021 containing GO biological process, no IEA and pathways.
+* genesets from the [baderlab genesetLinks to an external site.](https://download.baderlab.org/EM_Genesets/current_release/Human/symbol/)- Human_GOBP_AllPathways_noPFOCR_no_GO_iea_March_01_2024.gmt
 * maximum geneset size of 200
 * minimum geneset size of 15
-* gene set permutation
+* gene set permutation - set to 2000
 
 **Interpretation**
 
 1. Explain the reasons for using each of the above parameters.
+  - Ranked lists help identify pathways related to gene sets
+  - Gene sets contains annotations
+  - Maximum and minimum values help control for simpler analysis results 
+  - Increasing the amount of times genesets were randomized to create a null distribution when calculating the FDR. 
+
 
 2. What is the top gene set returned for the Mesenchymal sub type? What is the top gene set returned for the Immunoreactive subtype? For each of the genesets answer the below questions:
 
