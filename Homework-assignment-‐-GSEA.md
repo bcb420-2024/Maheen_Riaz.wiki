@@ -21,12 +21,16 @@ A GSEA preranked analysis is performed on g:Profiler using the following paramet
 2. What is the top gene set returned for the Mesenchymal sub type? What is the top gene set returned for the Immunoreactive subtype? For each of the genesets answer the below questions:
 
    1. What is its pvalue, ES, NES and FDR associated with it.
+       - p <0.01 and p<0.05
+       - FDR < 0.025
+       - ES: 0.8653797
+       - NES: 2.578585
 
    2. How many genes in its leading edge?
+       - 3465
 
    3. What is the top gene associated with this geneset.
-
-
+       - FBN1
 
 
 
