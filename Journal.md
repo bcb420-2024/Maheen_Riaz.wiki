@@ -18,3 +18,5 @@
 [Assignment 2 - Differential Gene expression and Preliminary ORA](https://github.com/bcb420-2024/Maheen_Riaz/wiki/Assignment-2-%E2%80%90-Differential-Gene-expression-and-Preliminary-ORA)
 
 [Homework assignment ‐ GSEA](https://github.com/bcb420-2024/Maheen_Riaz/wiki/Homework-assignment-%E2%80%90-GSEA)
+
+[Assignment 3 ‐ Data set Pathway and Network Analysis](https://github.com/bcb420-2024/Maheen_Riaz/wiki/Assignment-3-%E2%80%90-Data-set-Pathway-and-Network-Analysis)
