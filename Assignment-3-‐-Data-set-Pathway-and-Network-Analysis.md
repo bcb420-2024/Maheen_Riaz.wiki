@@ -10,6 +10,7 @@
 
 - For the GMT file i used [Human_GOBP_AllPathways_noPFOCR_no_GO_iea_April_01_2024_symbol.gmt](http://download.baderlab.org/EM_Genesets/current_release/Human/symbol/Human_GOBP_AllPathways_noPFOCR_no_GO_iea_April_01_2024_symbol.gmt) because it is the latest one. 
 
+- In A2, the total number of upregulated genes was 668, while there were a total of 1804 downregulated genes. The non-thresholded GSEA analysis results are in complete contrast as more upregulated genes (3823) were found in a case without a threshold as well as 1578 down regulated genes. 
 
 ### Visualize your Gene set Enrichment Analysis in Cytoscape
 
