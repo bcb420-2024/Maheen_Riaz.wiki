@@ -23,6 +23,70 @@
 
 ### References
 
+Anders, S., McCarthy, D. J., Chen, Y., Okoniewski, M., Smyth, G. K., Huber, W., & Robinson, M. D. (2013). Count-based differential expression analysis of RNA sequencing data using R and Bioconductor. *Nature Protocols, 8*(9), Article 9. [https://doi.org/10.1038/nprot.2013.099](https://doi.org/10.1038/nprot.2013.099)
+
+
+ComplexHeatmap. (n.d.). Bioconductor. Retrieved March 12, 2024, from [http://bioconductor.org/packages/ComplexHeatmap/](http://bioconductor.org/packages/ComplexHeatmap/)
+
+
+Durinck, S., Moreau, Y., Kasprzyk, A., Davis, S., De Moor, B., Brazma, A., & Huber, W. (2005). BioMart and Bioconductor: A powerful link between biological databases and microarray data analysis. *Bioinformatics, 21*(16), 3439–3440. [https://doi.org/10.1093/bioinformatics/bti525](https://doi.org/10.1093/bioinformatics/bti525)
+
+
+Geistlinger, L., Csaba, G., Santarelli, M., Ramos, M., Schiffer, L., Turaga, N., Law, C., Davis, S., Carey, V., Morgan, M., Zimmer, R., & Waldron, L. (2021). Toward a gold standard for benchmarking gene set enrichment analysis. *Briefings in Bioinformatics, 22*(1), 545–556. [https://doi.org/10.1093/bib/bbz158](https://doi.org/10.1093/bib/bbz158)
+
+
+Hossain, M. S., Raheem, E., Sultana, T. A., Ferdous, S., Nahar, N., Islam, S., Arifuzzaman, M., Razzaque, M. A., Alam, R., Aziz, S., Khatun, H., Rahim, A., & Morshed, M. (2017). Thalassemias in South Asia: Clinical lessons learnt from Bangladesh. *Orphanet Journal of Rare Diseases, 12*, 93. [https://doi.org/10.1186/s13023-017-0643-z](https://doi.org/10.1186/s13023-017-0643-z)
+
+
+Nanou, A., Toumpeki, C., Fanis, P., Bianchi, N., Cosenza, L. C., Zuccato, C., Sentis, G., Giagkas, G., Stephanou, C., Phylactides, M., Christou, S., Hadjigavriel, M., Sitarou, M., Lederer, C. W., Gambari, R., Kleanthous, M., & Katsantoni, E. (2021). Sex-specific transcriptional profiles identified in β-thalassemia patients. *Haematologica, 106*(4), 1207–1211. [https://doi.org/10.3324/haematol.2020.248013](https://doi.org/10.3324/haematol.2020.248013)
+
+
+Pico, A., Muetze, T., & Shannon, P. (n.d.). RCy3. Bioconductor. Retrieved April 3, 2024, from [http://bioconductor.org/packages/RCy3/](http://bioconductor.org/packages/RCy3/)
+
+
+R: MA-plot of a differential testing result. (n.d.). Retrieved March 11, 2024, from [https://search.r-project.org/CRAN/refmans/RNAseqQC/html/plot_ma.html](https://search.r-project.org/CRAN/refmans/RNAseqQC/html/plot_ma.html)
+
+
+Reimand, J., Isserlin, R., Voisin, V., Kucera, M., Tannus-Lopes, C., Rostamianfar, A., Wadi, L., Meyer, M., Wong, J., Xu, C., Merico, D., & Bader, G. D. (2019). Pathway enrichment analysis and visualization of omics data using g:Profiler, GSEA, Cytoscape and EnrichmentMap. *Nature Protocols, 14*(2), 482–517. [https://doi.org/10.1038/s41596-018-0103-9](https://doi.org/10.1038/s41596-018-0103-9)
+
+
+Ritchie, M. E., Phipson, B., Wu, D., Hu, Y., Law, C. W., Shi, W., & Smyth, G. K. (2015). Limma powers differential expression analyses for RNA-sequencing and microarray studies. *Nucleic Acids Research, 43*(7), e47. [https://doi.org/10.1093/nar/gkv007](https://doi.org/10.1093/nar/gkv007)
+
+
+Robinson, M. D., McCarthy, D. J., & Smyth, G. K. (2010). edgeR: A Bioconductor package for differential expression analysis of digital gene expression data. *Bioinformatics, 26*(1), 139–140. [https://doi.org/10.1093/bioinformatics/btp616](https://doi.org/10.1093/bioinformatics/btp616) since 2013), C. T. (de facto maintainer, & Lang, D. T. (2024a). RCurl: General Network (HTTP/FTP/...) Client Interface for R (1.98-1.14) [Computer software]. [https://cran.r-project.org/web/packages/RCurl/index.html](https://cran.r-project.org/web/packages/RCurl/index.html since 2013)
+
+
+Subramanian, A., Tamayo, P., Mootha, V. K., Mukherjee, S., Ebert, B. L., Gillette, M. A., Paulovich, A., Pomeroy, S. L., Golub, T. R., Lander, E. S., & Mesirov, J. P. (2005). Gene set enrichment analysis: A knowledge-based approach for interpreting genome-wide expression profiles. *Proceedings of the National Academy of Sciences, 102*(43), 15545–15550. [https://doi.org/10.1073/pnas.0506580102](https://doi.org/10.1073/pnas.0506580102)
+
+
+Taghavifar, F., Hamid, M., & Shariati, G. (2019). Gene expression in blood from an individual with β‐thalassemia: An RNA sequence analysis. *Molecular Genetics & Genomic Medicine, 7*(7), e00740. [https://doi.org/10.1002/mgg3.740](https://doi.org/10.1002/mgg3.740)
+
+
+Voskou, S., Aslan, M., Fanis, P., Phylactides, M., & Kleanthous, M. (2015). Oxidative stress in β-thalassaemia and sickle cell disease. *Redox Biology, 6*, 226–239. [https://doi.org/10.1016/j.redox.2015.07.018](https://doi.org/10.1016/j.redox.2015.07.018)
+
+
+Wadi, L., Meyer, M., Weiser, J., Stein, L. D., & Reimand, J. (2016). Impact of outdated gene annotations on pathway enrichment analysis. *Nature Methods, 13*(9), 705–706. [https://doi.org/10.1038/nmeth.3963](https://doi.org/10.1038/nmeth.3963)
+
+
+Wickham, H., Chang, W., Henry, L., Pedersen, T. L., Takahashi, K., Wilke, C., Woo, K., Yutani, H., Dunnington, D., Brand, T. van den, Posit, & PBC. (2024). ggplot2: Create Elegant Data Visualisations Using the Grammar of Graphics (3.5.0) [Computer software]. [https://cran.r-project.org/web/packages/ggplot2/index.html](https://cran.r-project.org/web/packages/ggplot2/index.html)
+
+
+Wickham, H., François, R., Henry, L., Müller, K., Vaughan, D., Software, P., & PBC. (2023). dplyr: A Grammar of Data Manipulation (1.1.4) [Computer software]. [https://cran.r-project.org/web/packages/dplyr/index.html](https://cran.r-project.org/web/packages/dplyr/index.html)
+
+
+Xie  aut, Y., cre, Sarma, A., Vogt, A., Andrew, A., Zvoleff, A., Al-Zubaidi, A., http://www.andre-simon.de), A. S. (the C. files under inst/themes/ were derived from the H. package, Atkins, A., Wolen, A., Manton, A., Yasumoto, A., Baumer, B., Diggs, B., Zhang, B., Yapparov, B., Pereira, C., 
+Dervieux, C., Hall, D., … PBC. (2023). knitr: A General-Purpose Package for Dynamic Report Generation in R (1.45) [Computer software]. [https://cran.r-project.org/web/packages/knitr/index.html](https://cran.r-project.org/web/packages/knitr/index.html)
+
+
+Xie, Y., Allaire, J. J., & Grolemund, G. (2023). *R Markdown: The Definitive Guide*. Chapman & Hall/CRC. [https://bookdown.org/yihui/rmarkdown/html-document.html](https://bookdown.org/yihui/rmarkdown/html-document.html)
+
+
+Yunshun Chen, Lizhong Chen, Aaron T. L. Lun, Pedro L. Baldoni, & Gordon K. Smyth. (2024). edgeR 4.0: Powerful differential analysis of sequencing data with expanded functionality and improved support for small counts and larger datasets. *bioRxiv, 2024.01.21.576131*. [https://doi.org/10.1101/2024.01.21.576131](https://doi.org/10.1101/2024.01.21.576131)
+
+
+Zhu  aut, H., cre, Travison, T., Tsai, T., Beasley, W., Xie, Y., Yu, G., Laurent, S., Shepherd, R., Sidi, Y., Salzer, B., Gui, G., Fan, Y., Murdoch, D., Arel-Bundock, V., & Evans, B. (2024). kableExtra: Construct Complex Table with “kable” and Pipe Syntax (1.4.0) [Computer software]. [https://cran.r-project.org/web/packages/kableExtra/index.html](https://cran.r-project.org/web/packages/kableExtra/index.html)
+
+
 
 ***
 > I tried including the previous notebooks in this one but the child command included the entire outside of the collapsable section. So I just saved important plots and tables from the first two assignments and included those instead.
