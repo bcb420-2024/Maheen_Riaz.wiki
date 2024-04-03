@@ -14,6 +14,7 @@
 
 ### Visualize your Gene set Enrichment Analysis in Cytoscape
 
+- I tried running the EM within Cytoscape app through R but it was just not working so I made EM through the app instead following the [tutorial](https://baderlab.github.io/CBW_Pathways_2023/gsea_mod3.html) provided
 
 ### Interpretation and detailed view of results
 
