@@ -32,6 +32,8 @@
 
 ### Interpretation and detailed view of results
 
+- Nanou et al.(2021) found that most genes were down regulated and the results in this assignment are consistent to it meaning that genes responsible for cellular and biological mechanism are overly downregulated in TM patients. However, the non-thresholded results found a greater number of up regulated genes than down regulated genes. Therefore, indicating that the more upregulated genes were able to pass the analysis without the presence of a threshold. 
+
 - It was a bit tricky to discuss the pathways because the paper does not discuss them in detail therefore I just used other literature and the themes in my EM along with broad pathways mentioned in the paper to interpret. Also, in the paper there is no 'treatment' so I did not do a post-analysis of the main network using specific transcription factors, microRNAs or drugs.
 - I decided to use the NES vs Significance plot for one of the visualizations because it exhibited high enrichment along with statistical significance. 
 - I also chose to do a cluster thematic enrichment map of GSEA Results within Cytoscape using GeneMANIA. It was through this [tutorial](https://baderlab.github.io/CBW_Pathways_2023/gsea_mod3.html)
